@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  /* --- Mapeo de Tokens para Tailwind v4 --- */
+  --color-portfolio-bg: var(--bg);
+  --color-portfolio-bgSecondary: var(--bg-secondary);
+  --color-portfolio-text: var(--text-h);
+  --color-portfolio-textMuted: var(--text);
+  --color-portfolio-accent: var(--accent);
+  --color-portfolio-accentHover: var(--accent-hover);
+  --color-portfolio-borderColor: var(--border);
+
+  /* --- MODO CLARO --- */
+  --bg: #ffffff;               /* Fondo base (Blanco puro) */
+  --bg-secondary: #f4f5f7;     /* Fondo alterno (Gris muy limpio para contrastar secciones) */
+  --card-bg: #ffffff;          /* Las tarjetas dentro de las secciones grises volverán a ser blancas */
+  --text: #555555;
+  --text-h: #1f242d;
+  --border: rgba(0, 0, 0, 0.06);
+  
+  --accent: #00eeff;
+  --accent-hover: #00ccdd;
+  
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+.dark {
+  /* --- MODO OSCURO --- */
+  --bg: #1f242d;               /* Fondo base oscuro profundo */
+  --bg-secondary: #191d24;     /* Fondo alterno (Aún más oscuro para romper la monotonía) */
+  --card-bg: #242a36;          /* Tarjetas que flotan sobre ambos fondos con un tono gris-azulado */
+  --text: #9ca3af;
+  --text-h: #ffffff;
+  --border: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ==========================================================================
+   ✨ Alternancia automática de secciones y tarjetas (Corregido)
+   ========================================================================== */
+
+/* 1. Secciones impares: Fondo base */
+main > section:nth-child(odd) {
+  background-color: var(--bg);
+  transition: background-color 0.3s ease;
+}
+
+/* 2. Secciones pares y footer: Fondo secundario de contraste */
+main > section:nth-child(even), footer {
+  background-color: var(--bg-secondary);
+  transition: background-color 0.3s ease;
+}
+
+/* 3. Tarjetas e inputs reales (Evitamos romper elementos de la línea de tiempo) */
+.rounded-2xl, 
+form input, 
+form textarea,
+.project-card,
+.cert-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* 4. Aseguramos que la línea vertical de educación y sus nodos usen tu cian eléctrico */
+.education-line, 
+.timeline-line,
+.education-dot,
+.timeline-dot {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+/* ==========================================================================
+   🚀 AJUSTES GLOBALES DE NAVEGACIÓN Y COMPORTAMIENTO
+   ========================================================================== */
+
+@border-base {
+  html {
+    /* Forzamos a todo el documento a dejar un espacio virtual de 80px 
+       (el alto exacto de tu Header) cada vez que haga un salto de scroll */
+    scroll-padding-top: 5rem; /* 80px (h-20) */
+    scroll-behavior: smooth;
+  }
+}
+
+/* Alternativa pura en CSS si tu linter se queja de @utility */
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
