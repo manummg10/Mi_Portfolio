@@ -28,7 +28,7 @@ export default function Contacto() {
           <FaEnvelope /> Escríbeme por Correo
         </a>
         <a 
-          href="https://linkedin.com" 
+          href="https://www.linkedin.com/in/manumorairagarcia" 
           target="_blank" 
           rel="noopener noreferrer"
           className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-[#00eeff] text-[#00eeff] font-semibold text-sm rounded-full hover:bg-[#00eeff] hover:text-[#191d24] hover:shadow-[0_0_1rem_#00eeff] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
@@ -43,7 +43,7 @@ export default function Contacto() {
         {/* Fila de Redes Estilizadas */}
         <div className="flex items-center gap-4 mb-6">
           <a 
-            href="https://linkedin.com" 
+            href="https://www.linkedin.com/in/manumorairagarcia" 
             target="_blank" 
             rel="noreferrer"
             className="w-10 h-10 rounded-full border-2 border-[#00eeff] flex items-center justify-center text-[#00eeff] hover:bg-[#00eeff] hover:text-[#191d24] hover:shadow-[0_0_1rem_#00eeff] transition-all duration-300"
@@ -52,7 +52,7 @@ export default function Contacto() {
             <FaLinkedinIn size={18} />
           </a>
           <a 
-            href="https://github.com" 
+            href="https://github.com/manummg10" 
             target="_blank" 
             rel="noreferrer"
             className="w-10 h-10 rounded-full border-2 border-[#00eeff] flex items-center justify-center text-[#00eeff] hover:bg-[#00eeff] hover:text-[#191d24] hover:shadow-[0_0_1rem_#00eeff] transition-all duration-300"

@@ -1,7 +1,13 @@
 @import "tailwindcss";
 
-:root {
-  /* --- Mapeo de Tokens para Tailwind v4 --- */
+/* Tailwind v4 no lee tailwind.config.js: el modo oscuro y los colores se declaran aquí. */
+
+/* Las clases dark: siguen al botón de tema (clase .dark en <html>), no al sistema operativo. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colores propios (bg-portfolio-bg, text-portfolio-textMuted…). Apuntan a las variables
+   de abajo, que cambian solas con .dark; por eso las versiones "dark…" usan las mismas. */
+@theme inline {
   --color-portfolio-bg: var(--bg);
   --color-portfolio-bgSecondary: var(--bg-secondary);
   --color-portfolio-text: var(--text-h);
@@ -9,6 +15,13 @@
   --color-portfolio-accent: var(--accent);
   --color-portfolio-accentHover: var(--accent-hover);
   --color-portfolio-borderColor: var(--border);
+  --color-portfolio-darkBg: var(--bg);
+  --color-portfolio-darkBgSecondary: var(--bg-secondary);
+  --color-portfolio-darkText: var(--text-h);
+  --color-portfolio-darkTextMuted: var(--text);
+}
+
+:root {
 
   /* --- MODO CLARO --- */
   --bg: #ffffff;               /* Fondo base (Blanco puro) */
