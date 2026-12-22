@@ -40,9 +40,9 @@ export default function Proyectos() {
     },
     {
       id: 'pokemanu',
-      title: 'PokeManu: Explorador de Pokémon',
-      techs: ['React', 'Vite', 'JavaScript', 'CSS3'],
-      desc: 'Aplicación interactiva que consume la API de Pokémon para mostrar información detallada. Permite buscar, filtrar y navegar usando componentes React, hooks y manejo de datos externos.',
+      title: 'PokeManu: Pokédex',
+      techs: ['React', 'Vite', 'PokeAPI', 'localStorage'],
+      desc: 'Pokédex con los 1025 Pokémon y 302 formas especiales. Buscador, filtros por tipo y generación, fichas con estadísticas, debilidades y evoluciones, creador de equipos con análisis y el minijuego «¿Quién es ese Pokémon?».',
       img: 'img/PokeManu.jpg',
       demo: 'https://pokemanu.netlify.app/',
       repo: 'https://github.com/manummg10/Api_Pokemon',
