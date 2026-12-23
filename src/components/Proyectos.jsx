@@ -13,12 +13,12 @@ export default function Proyectos() {
       demo: 'https://barflow.netlify.app/',
     },
     {
-      id: 'moneymind',
-      title: 'MoneyMind',
-      techs: ['React', 'Tailwind CSS', 'JavaScript'],
-      desc: 'Proyecto de Fin de Grado (TFG). Aplicación web orientada a la gestión y optimización financiera personal, diseñada con una interfaz limpia e interactiva para mejorar el control de presupuestos y objetivos de ahorro.',
-      img: 'img/moneymind.PNG',
-      demo: 'https://moneymindopti.netlify.app/',
+      id: 'alma',
+      title: 'ALMA · Finanzas con IA',
+      techs: ['React', 'Tailwind CSS', 'ASP.NET Core', 'MySQL', 'IA (Llama)', 'PWA'],
+      desc: 'Evolución de mi TFG MoneyMind. App de finanzas personales con cuentas, presupuestos, pagos recurrentes, metas de ahorro, modo viaje con cambio de divisa real, logros y un asistente con IA que registra gastos hablando. Pruébala con el modo demo, sin registrarte.',
+      img: 'img/ALMA.jpg',
+      demo: 'https://almaia.netlify.app/login',
     },
     {
       id: 'manuflix',
