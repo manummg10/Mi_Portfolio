@@ -50,9 +50,9 @@ export default function Proyectos() {
     {
       id: 'tarjeta-digital',
       title: 'Tarjeta Digital',
-      techs: ['HTML5', 'CSS3', 'JavaScript'],
-      desc: 'Una tarjeta de presentación digital interactiva. Muestra de forma compacta y profesional la información personal o de contacto de un usuario (versión web responsive).',
-      img: 'img/TARJETA.jpg',
+      techs: ['HTML5', 'CSS3', 'JavaScript', 'Canvas'],
+      desc: 'Mi tarjeta de presentación digital: contacto directo por WhatsApp, email o llamada, redes y portfolio, botón para guardar el contacto en la agenda (vCard), compartir y un código QR en el reverso con giro 3D.',
+      img: 'img/TarjetaDigital.jpg',
       demo: 'https://tarjetdigital.netlify.app/',
       repo: 'https://github.com/manummg10/Tarjeta-Digital',
     },
