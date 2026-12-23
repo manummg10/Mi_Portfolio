@@ -66,6 +66,24 @@ export default function Proyectos() {
       demoLabel: 'Descargar .jar',
       repo: 'https://github.com/manummg10/-Juego-Wordle-utilizando-Java',
     },
+    {
+      id: 'defensa-galactica',
+      title: 'Defensa Galáctica',
+      techs: ['JavaScript', 'Canvas', 'Web Audio', 'HTML5'],
+      desc: 'Juego de naves arcade en canvas, sin librerías: oleadas cada vez más difíciles, tres tipos de ovni, un jefe cada 5 oleadas, mejoras (triple disparo, escudo y vida), récord y controles táctiles para jugar en el móvil con el dedo.',
+      img: 'img/DefensaGalactica.jpg',
+      demo: 'https://defensa-galactica.netlify.app/',
+      repo: 'https://github.com/manummg10/defensa-galactica',
+    },
+    {
+      id: 'manurcado',
+      title: 'Manurcado',
+      techs: ['JavaScript', 'SVG', 'CSS3', 'localStorage'],
+      desc: 'El juego del ahorcado en español con estética retro: 194 palabras en 8 categorías, tres dificultades, tildes que no hacen trampa, pistas y letras a cambio de puntos, rachas, niveles y estadísticas guardadas en el navegador.',
+      img: 'img/Manurcado.jpg',
+      demo: 'https://manurcado.netlify.app/',
+      repo: 'https://github.com/manummg10/Manurcado',
+    },
   ];
 
   return (
