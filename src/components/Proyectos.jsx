@@ -1,4 +1,4 @@
-import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaGithub, FaExternalLinkAlt, FaDownload } from 'react-icons/fa';
 
 export default function Proyectos() {
   // PROYECTOS EN PRODUCCIÓN + PERSONALES REALES
@@ -59,9 +59,11 @@ export default function Proyectos() {
     {
       id: 'wordle-java',
       title: 'Juego Wordle utilizando Java',
-      techs: ['Java', 'POO', 'Ficheros', 'Eclipse'],
-      desc: 'Versión en consola del clásico juego Wordle desarrollado en Java. El jugador debe adivinar una palabra secreta en varios intentos, aplicando bases de programación orientada a objetos.',
-      img: 'img/juego-Wordle-utilizando-Java.jpg',
+      techs: ['Java', 'POO', 'Ficheros', 'Tests'],
+      desc: 'Juego de adivinar palabras en la consola, hecho en Java con programación orientada a objetos. Tiene 502 palabras, colores en cada intento, un teclado que marca las letras usadas, estadísticas con rachas y un resultado con emojis para compartir. Se descarga como .jar y se juega con Java 11.',
+      img: 'img/WordleJava.jpg',
+      demo: 'https://github.com/manummg10/-Juego-Wordle-utilizando-Java/releases/latest',
+      demoLabel: 'Descargar .jar',
       repo: 'https://github.com/manummg10/-Juego-Wordle-utilizando-Java',
     },
   ];
@@ -134,7 +136,8 @@ export default function Proyectos() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-4 py-2 bg-[#00eeff] text-[#191d24] font-bold text-xs rounded-full hover:shadow-[0_0_1rem_#00eeff] transition-all duration-300"
                     >
-                      <FaExternalLinkAlt aria-hidden="true" /> Ver web
+                      {project.demoLabel ? <FaDownload aria-hidden="true" /> : <FaExternalLinkAlt aria-hidden="true" />}{' '}
+                      {project.demoLabel || 'Ver web'}
                     </a>
                   )}
                   {project.repo && (
