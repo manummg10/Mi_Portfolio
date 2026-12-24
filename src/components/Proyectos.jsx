@@ -92,6 +92,16 @@ export default function Proyectos() {
       repo: 'https://github.com/manummg10/Api_Pokemon',
     },
     {
+      id: 'podernet',
+      grupos: ['apps'],
+      title: 'PoderNet · Test de velocidad',
+      techs: ['JavaScript', 'APIs REST', 'SVG', 'localStorage'],
+      desc: 'Test de velocidad de internet que mide de verdad ping, jitter, bajada y subida contra los servidores de Cloudflare, con esfera en directo, «nivel de poder» de tu conexión, qué puedes hacer con ella e historial de pruebas con récord.',
+      img: 'img/PoderNet.jpg',
+      demo: 'https://podernet.netlify.app/',
+      repo: 'https://github.com/manummg10/gokupower-site',
+    },
+    {
       id: 'tarjeta-digital',
       grupos: ['webs'],
       title: 'Tarjeta Digital',
