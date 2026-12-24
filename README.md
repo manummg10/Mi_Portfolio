@@ -1,16 +1,30 @@
-# React + Vite
+# Portfolio · Manu Moraira
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mi portfolio personal como desarrollador: quién soy, mi experiencia, formación, certificaciones, el stack que uso y los proyectos que tengo publicados.
 
-Currently, two official plugins are available:
+**Web:** https://manuportfoliobeta.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Secciones
 
-## React Compiler
+- **Sobre mí**: presentación.
+- **Experiencia y Educación**: trayectoria profesional y formación.
+- **Stack**: lenguajes, frameworks y herramientas.
+- **Proyectos**: cada proyecto con captura, tecnologías, demo y código. Entre ellos están la web de Koh Tao Café (cliente real), BarFlow, ALMA, ManuFlix, PokeManu y varios juegos.
+- **Certificaciones**: títulos y cursos.
+- **Contacto**: formulario, enlaces y botón flotante de WhatsApp.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Las secciones aparecen con una animación al hacer scroll, y la web se adapta al móvil.
 
-## Expanding the ESLint configuration
+## Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, Vite, Tailwind CSS 4 y react-icons. Publicado en Netlify.
+
+## Ejecutar en local
+
+```bash
+npm install
+npm run dev      # desarrollo
+npm run build    # genera dist/
+```
+
+Para añadir o editar un proyecto, se cambia la lista `projectsData` de `src/components/Proyectos.jsx` y se pone su captura en `public/img/`.
