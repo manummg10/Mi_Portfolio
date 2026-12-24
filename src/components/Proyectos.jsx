@@ -5,6 +5,15 @@ export default function Proyectos() {
   // demo: web publicada (opcional) · repo: código en GitHub (opcional)
   const projectsData = [
     {
+      id: 'koh-tao',
+      title: 'Koh Tao Café · Cliente real',
+      techs: ['React', 'Vite', 'Tailwind CSS', 'Cloudflare Pages', 'SEO'],
+      desc: 'Web de una cafetería de El Ejido antes de su apertura. Página única en español e inglés con vídeo de portada, carta digital con categorías fijas y alérgenos, código QR para las mesas, oferta de empleo, mapa y animaciones al hacer scroll.',
+      img: 'img/KohTao.jpg',
+      demo: 'https://cafeteriakohtao.pages.dev/',
+      repo: 'https://github.com/manummg10/cafeteria-koh-tao',
+    },
+    {
       id: 'barflow',
       title: 'BarFlow',
       techs: ['JavaScript', 'HTML5', 'CSS3', 'localStorage'],
