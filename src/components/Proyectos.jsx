@@ -14,6 +14,15 @@ export default function Proyectos() {
       repo: 'https://github.com/manummg10/cafeteria-koh-tao',
     },
     {
+      id: 'pixelnova',
+      title: 'PixelNova · Agencia web',
+      techs: ['React', 'Vite', 'CSS3', 'Accesibilidad'],
+      desc: 'Web de una agencia de diseño web con calculadora de presupuesto al momento (tipo de web, páginas, extras y plazo), asistente de chat que guía por la web, trabajos filtrables y formulario con validación campo a campo.',
+      img: 'img/PixelNova.jpg',
+      demo: 'https://pixelnova-agencia.netlify.app/',
+      repo: 'https://github.com/manummg10/PixelNova',
+    },
+    {
       id: 'barflow',
       title: 'BarFlow',
       techs: ['JavaScript', 'HTML5', 'CSS3', 'localStorage'],
