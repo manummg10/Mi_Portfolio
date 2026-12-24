@@ -1,10 +1,11 @@
 import {
     SiReact, SiTailwindcss, SiNodedotjs, SiDotnet, SiSpringboot,
-    SiMysql, SiMariadb, SiSqlite, SiVite
+    SiMysql, SiMariadb, SiSqlite, SiVite, SiSass, SiPwa, SiMeta,
+    SiNpm, SiNetlify, SiCloudflare
 } from 'react-icons/si';
 import { FaJava, FaHtml5, FaCss3Alt, FaJsSquare, FaGitAlt, FaGithub } from 'react-icons/fa';
 import { BiCodeAlt, BiServer, BiData, BiWrench, BiTrendingUp } from 'react-icons/bi';
-import { TbBrandCSharp, TbBrandVisualStudio } from 'react-icons/tb';
+import { TbBrandCSharp, TbBrandVisualStudio, TbBrandVscode, TbApi } from 'react-icons/tb';
 
 export default function Stack() {
     const categorias = [
@@ -13,41 +14,49 @@ export default function Stack() {
             IconCat: BiCodeAlt,
             tecnologias: [
                 { name: 'React', Icon: SiReact, color: '#61DAFB' },
-                { name: 'Vite', Icon: SiVite, color: '#646CFF' }, // <-- Añadido por tu proyecto de San Miguel
+                { name: 'Vite', Icon: SiVite, color: '#646CFF' },
                 { name: 'Tailwind CSS', Icon: SiTailwindcss, color: '#38BDF8' },
                 { name: 'JavaScript', Icon: FaJsSquare, color: '#F7DF1E' },
                 { name: 'HTML5', Icon: FaHtml5, color: '#E34F26' },
                 { name: 'CSS3', Icon: FaCss3Alt, color: '#1572B6' },
+                { name: 'Sass', Icon: SiSass, color: '#CC6699' },
+                { name: 'PWA', Icon: SiPwa, color: '#A35BFF' },
             ]
         },
         {
-            titulo: 'Backend & Reportería',
+            titulo: 'Backend, APIs e IA',
             IconCat: BiServer,
             tecnologias: [
                 { name: 'C#', Icon: TbBrandCSharp, color: '#239120' },
-                { name: '.NET', Icon: SiDotnet, color: '#512BD4' },
+                { name: '.NET', Icon: SiDotnet, color: '#8C6CF0' },
                 { name: 'Node.js', Icon: SiNodedotjs, color: '#339933' },
-                { name: 'FastReport', Icon: BiTrendingUp, color: '#FF5733' }, // <-- Añadido por tus desarrollos analíticos corporativos
+                { name: 'FastReport', Icon: BiTrendingUp, color: '#FF5733' },
                 { name: 'Java', Icon: FaJava, color: '#E76F51' },
                 { name: 'Spring Boot', Icon: SiSpringboot, color: '#6DB33F' },
+                { name: 'APIs REST', Icon: TbApi, color: '#00B3B3' },
+                { name: 'IA (Llama)', Icon: SiMeta, color: '#0081FB' },
             ]
         },
         {
             titulo: 'Bases de Datos',
             IconCat: BiData,
             tecnologias: [
-                { name: 'MySQL', Icon: SiMysql, color: '#4479A1' },
-                { name: 'MariaDB', Icon: SiMariadb, color: '#003545' },
-                { name: 'SQLite', Icon: SiSqlite, color: '#003B57' },
+                { name: 'MySQL', Icon: SiMysql, color: '#5E9BD1' },
+                { name: 'MariaDB', Icon: SiMariadb, color: '#C0765A' },
+                { name: 'SQLite', Icon: SiSqlite, color: '#44A8E0' },
             ]
         },
         {
-            titulo: 'Herramientas y Entornos',
+            titulo: 'Herramientas y Despliegue',
             IconCat: BiWrench,
             tecnologias: [
                 { name: 'Git', Icon: FaGitAlt, color: '#F05032' },
-                { name: 'GitHub', Icon: FaGithub, color: '#FFFFFF' },
-                { name: 'Visual Studio', Icon: TbBrandVisualStudio, color: '#5C2D91' },
+                { name: 'GitHub', Icon: FaGithub, color: '#8B949E' },
+                { name: 'Visual Studio', Icon: TbBrandVisualStudio, color: '#9B6BDF' },
+                { name: 'VS Code', Icon: TbBrandVscode, color: '#2F9BF0' },
+                { name: 'npm', Icon: SiNpm, color: '#CB3837' },
+                { name: 'Netlify', Icon: SiNetlify, color: '#32C9BE' },
+                { name: 'Cloudflare Pages', Icon: SiCloudflare, color: '#F38020' },
             ]
         }
     ];

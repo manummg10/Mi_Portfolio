@@ -115,3 +115,16 @@ form textarea,
   0% { transform: translateX(0%); }
   100% { transform: translateX(-50%); }
 }
+/* Entrada de las tarjetas de proyectos al cambiar de grupo */
+.tarjeta-entra {
+  animation: tarjeta-entra 0.5s ease-out both;
+}
+
+@keyframes tarjeta-entra {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta-entra { animation: none; }
+}

@@ -88,7 +88,7 @@ export default function SobreMi() {
         </h3>
 
         {/* FUSIÓN DE CONTENIDO: Párrafos de perfil redactados para destacar tu valor en QUATUOR */}
-        <div className="mt-5 mb-8 text-xs sm:text-sm md:text-base text-portfolio-textMuted dark:text-portfolio-darkTextMuted max-w-xl mx-auto md:mx-0 space-y-4 leading-relaxed font-normal text-justify md:text-left transition-colors duration-300">
+        <div className="mt-5 mb-8 text-xs sm:text-sm md:text-base text-portfolio-textMuted dark:text-portfolio-darkTextMuted max-w-xl mx-auto md:mx-0 space-y-4 leading-relaxed font-normal text-left transition-colors duration-300">
           <p>
             Soy Técnico Superior en <strong className="text-portfolio-text dark:text-white font-semibold">Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> y actualmente trabajo como <strong className="text-[#00eeff] font-semibold">Desarrollador de Software Full Stack en QUATUOR SOFTWARE</strong>. Mi día a día consiste en transformar requerimientos lógicos de alta complejidad en soluciones web e industriales eficientes.
           </p>
