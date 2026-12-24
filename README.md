@@ -11,7 +11,7 @@ Mi portfolio personal como desarrollador: quién soy, mi experiencia, formación
 - **Stack**: lenguajes, frameworks y herramientas.
 - **Proyectos**: cada proyecto con captura, tecnologías, demo y código. Entre ellos están la web de Koh Tao Café (cliente real), BarFlow, ALMA, ManuFlix, PokeManu y varios juegos.
 - **Certificaciones**: títulos y cursos.
-- **Contacto**: formulario, enlaces y botón flotante de WhatsApp.
+- **Contacto**: email, redes y botón flotante de WhatsApp.
 
 Las secciones aparecen con una animación al hacer scroll, y la web se adapta al móvil.
 
